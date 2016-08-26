@@ -19,7 +19,7 @@ Returns the created RPSL object. This object is not the same as the one used as 
 
 ## Exceptions
 
-This method does not emit or catch Exceptions unless the transport layer does so.
+If the passed in object is not valid, the JSON serialiser will emit an `IncompleteRPSLObjectException`. Additionally, the transport layer may emit an appropriate exception if the request fails.
 
 ## Notes
 
