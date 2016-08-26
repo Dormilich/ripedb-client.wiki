@@ -27,7 +27,7 @@ In case the WHOIS API returns with an error code, the used transport layer shoul
 
 If the `source` attribute is not set, the web service will set it according to the current mode.
 
-## Examples
+## Example
 
 ```php
 <?php
