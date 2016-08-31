@@ -37,3 +37,5 @@ Specific candidate methods
 - toMail (a plain text body for update-by-email)
 
 Implementation details of the `IteratorAggregate`, `Countable`, and `JsonSerialize` interfaces may vary for each RIR (subject to assessment). However the `ArrayAccess` interface may be left general.
+
+Note: comments may be transmitted separately in a request
