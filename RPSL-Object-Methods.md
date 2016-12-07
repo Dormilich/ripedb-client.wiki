@@ -82,7 +82,7 @@ Tests if all required attributes are defined (have a value).
 boolean public function Object::isValid ()
 ```
 
-## Object::checkValidity() (version ≥ 1.1)
+## Object::checkValidity() [version ≥ 1.1]
 
 Throws an `IncompleteRPSLObjectException` on the first required attribute that is not defined.
 
