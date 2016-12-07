@@ -46,7 +46,7 @@ try {
 	$paul = $ripe->read($paul);
 
 	// add a value to a multiple attribute
-	$paul['address'][] = 'Netherlands';
+	$paul->addAttribute('address', 'Netherlands');
 
 	// update the object in the RIPE DB
 	$paul = $ripe->update($paul);
